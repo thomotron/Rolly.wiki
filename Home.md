@@ -5,9 +5,11 @@
 - [setsheet](#setsheet)  
 - [ranges](#ranges)  
 - [addranges](#addranges)  
-- [setranges](#setranges)   
+- [setranges](#setranges) 
+- [channel](#channel)  
 
-**NOTE:** Replace everything between and including the `<` and `>`s with the argument content. e.g. `#rolly create <message>` would be used like `#rolly create hello yes this is a message`
+**NOTE:** Replace everything between and including the `<` and `>`s with the argument content. e.g. `#rolly create <message>` would be used like `#rolly create hello yes this is a message`.  
+Arguments in angle brackets are `<mandatory>`, whereas arguments in square brackets are `[optional]`.
 
 ### `help`
 Usage: `#rolly help`
@@ -40,3 +42,8 @@ Adds one or more areas of the sheet that Rolly will be able to modify. The range
 Usage: `#rolly setranges <range> <another range> <more ranges...>`
 
 Much like [addranges](#addranges), but replaces all of the current ranges with the ones given in the command.
+
+### `channel`
+Usage: `#rolly channel [channel]`
+
+Shows or sets the channel that Rolly will create roll call messages in. To get the current channel setting, just run the command without any further parameters. To set the channel, run `channel` followed by a channel mention (e.g. `#general`) or `none` to use the channel the [create](#create) message is sent in.
